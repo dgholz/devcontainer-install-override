@@ -1,0 +1,8 @@
+{
+  "id": "use-tr",
+  "version": "1.0.0",
+  "name": "Uses /usr/bin/tr",
+  "dependsOn": {
+    "./features/common": {}
+  }
+}

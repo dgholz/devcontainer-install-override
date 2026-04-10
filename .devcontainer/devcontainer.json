@@ -1,0 +1,11 @@
+{
+    "image": "mcr.microsoft.com/devcontainers/base:trixie",
+    "features": {
+        "./features/use-tr": {},
+        "./features/remove-tr": {}
+    },
+    "overrideFeatureInstallOrder": [
+      "./features/use-tr",
+      "./features/remove-tr"
+    ]
+}

@@ -1,0 +1,5 @@
+{
+  "id": "remove-tr",
+  "version": "1.0.0",
+  "name": "Removes /usr/bin/tr"
+}
